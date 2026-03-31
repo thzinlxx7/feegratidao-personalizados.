@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eee;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      width: 300px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #1a73e8;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    a {
+      display: block;
+      margin-top: 15px;
+      color: #1a73e8;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Criar Conta</h2>
+
+    <input type="email" id="email" placeholder="Email">
+    <input type="tel" id="telefone" placeholder="Telefone">
+    <input type="password" id="senha" placeholder="Senha">
+
+    <button onclick="validar()">Cadastrar</button>
+
+    <a href="primeirapagina.html">Já tenho uma conta</a>
+  </div>
+
+  <script>
+    function validar() {
+      let email = document.getElementById("email").value;
+      let telefone = document.getElementById("telefone").value;
+      let senha = document.getElementById("senha").value;
+
+      if (email === "" || telefone === "" || senha === "") {
+        alert("Preencha todos os campos!");
+      } else {
+        window.location.href = "site.html";
+      }
+    }
+  </script>
+
+</body>
+</html>
